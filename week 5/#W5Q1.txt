@@ -1,0 +1,24 @@
+#W5Q1
+  Internal Factors (Controllable)
+ ---Strengths (Assets & Advantages)---
+Technical Controls: Implementation of Multi-Factor Authentication (MFA), end-to-end data encryption, and robust firewalls.
+Infrastructure: Centralised, climate-controlled server rooms with physical access controls and redundant power (UPS).
+Policy & Compliance: Established Incident Response Plans and regular, automated data backups stored off-site.
+Human Expertise: A team of certified professionals (e.g., CISSP, CISA) with experience in threat monitoring and triage. 
+ ---Weaknesses (Gaps & Vulnerabilities) ---
+Legacy Technology: Dependency on outdated hardware or software that no longer receives security patches.
+Human Error: Lack of regular security awareness training, leading to poor password hygiene or susceptibility to phishing.
+Resource Constraints: Understaffed IT departments or a lack of dedicated budget for modern security tools.
+Policy Gaps: Missing or unenforced policies for Bring Your Own Device (BYOD) and remote access.
+
+  External Factors (Uncontrollable)
+ ---Opportunities (Growth & Improvement)---
+Technological Advancements: Adopting AI-driven threat detection or migrating to secure Cloud-based architectures (Zero Trust).
+Compliance Alignment: Using new regulations (like GDPR or ISO 27001) as a lever to justify increased security spending.
+Security Services: Partnering with Managed Security Service Providers (MSSPs) for 24/7 SOC monitoring.
+Industry Trends: Utilizing cyber insurance to mitigate the financial impact of potential breaches. 
+ ---Threats (Risks & Challenges)---
+Evolving Attacks: Increasing sophistication of Ransomware-as-a-Service, AI-powered phishing, and Zero-day exploits.
+Supply Chain Risks: Vulnerabilities introduced through third-party vendors, suppliers, or software dependencies.
+Environmental Factors: Natural disasters (fire, flooding) that could physically damage data centers.
+Talent Competition: Global shortage of qualified cybersecurity professionals, making it difficult to hire or retain skilled staff.
